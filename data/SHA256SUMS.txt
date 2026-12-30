@@ -1,0 +1,2 @@
+7f74cf1aadb6a0694cfd9b04509f077cbdc5a26177ae8070ee6bb205821c1760  data/streamflow.zip
+7d2480b2cd8767ed2a2361c7d8217059faad15b1590f46ee5db226a042d67f3f  data/attributes.zip
